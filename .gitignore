@@ -1,0 +1,34 @@
+# PHP
+*.log
+*.cache
+/vendor/
+
+# AI Prompt (exclude from repo)
+MASTER_PROMPT.MD
+
+# Documentation (keep local only)
+docs/
+.env
+.env.local
+*.local.php
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uploads (keep directory, ignore contents)
+public/assets/uploads/*
+!public/assets/uploads/README.md
+!public/assets/uploads/.gitkeep
+
+# Temp files
+*.tmp
+*.bak
+*.swp
+*~
