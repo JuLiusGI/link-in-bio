@@ -6,7 +6,7 @@ A self-hosted, lightweight landing page system to centralize your social links i
 ![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-## ✨ Features
+## Features
 
 - **Dynamic Profile Rendering** - Public page via URL slug (`?u=username`)
 - **Secure Admin Dashboard** - Password-protected management area
@@ -15,7 +15,7 @@ A self-hosted, lightweight landing page system to centralize your social links i
 - **Secure File Uploads** - Validated image uploads with MIME checking
 - **Modern UI** - Glassmorphism design with Tailwind CSS & Lucide icons
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -75,9 +75,9 @@ A self-hosted, lightweight landing page system to centralize your social links i
 - **Username**: `admin`
 - **Password**: `password123`
 
-> ⚠️ **Change the default password immediately in production!**
+> **Change the default password immediately in production!**
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 link-in-bio/
@@ -94,7 +94,7 @@ link-in-bio/
 └── database/                # SQL schema
 ```
 
-## 🔒 Security Features
+## Security Features
 
 - PDO Prepared Statements (SQL injection protection)
 - XSS prevention with `htmlspecialchars()`
